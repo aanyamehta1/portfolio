@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aanya Mehta - Computer Science and Math, Business @ UMass Amherst | Data, Software Engineering, AI/ML</title>
+  <meta name="description" content="Aanya Mehta - Computer Science and Math, Business student at UMass Amherst focused on Data, Software Engineering, and AI/ML systems." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aanyamehta.com/" />
+  <meta property="og:title" content="Aanya Mehta - Computer Science and Math, Business @ UMass Amherst | Data, Software Engineering, AI/ML" />
+
+  <!-- SF Pro (Display/Text) -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sf-pro-display/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sf-pro-display/700.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sf-pro-text/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sf-pro-text/600.css">
+
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👩‍💻</text></svg>">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Nav -->
+  <header class="navbar" role="banner">
+    <nav class="container navbar-content" role="navigation" aria-label="Main">
+      <a class="navbar-brand" href="#">AM</a>
+      <ul class="navbar-links">
+        <li><a class="navbar-link" href="#about">About</a></li>
+        <li><a class="navbar-link" href="#projects">Projects</a></li>
+        <li><a class="navbar-link" href="#experience">Experience</a></li>
+        <li><a class="navbar-link" href="#beyond">Beyond Work</a></li>
+        <li><a class="navbar-link" href="#tech">Tech</a></li>
+        <li><a class="navbar-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Theme toggle -->
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3Z" stroke="currentColor" stroke-width="1.75"/>
+        </svg>
+        <span class="toggle-label">Theme</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 id="hero-title">Aanya Mehta</h1>
+          <p class="hero-subtitle">Computer Science and Math, Business @ UMass Amherst<br>Data, Software Engineering, AI/ML</p>
+          <p class="hero-one-liner">I build scalable backends and agentic AI systems that ship.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img class="hero-photo" src="images/profile.jpg" alt="Aanya Mehta" width="280" height="280"/>
+          <!-- Right-side bubbles -->
+          <div class="bubble bubble-1" aria-hidden="true"></div>
+          <div class="bubble bubble-2" aria-hidden="true"></div>
+          <div class="bubble bubble-3" aria-hidden="true"></div>
+          <div class="bubble bubble-4" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect -->
+    <section class="connect-section" aria-labelledby="connect-title">
+      <div class="container">
+        <div class="connect-card">
+          <h2 id="connect-title">Let's Connect</h2>
+          <p class="connect-subtext">Open to 2026 SWE / Data / AI roles — let's connect.</p>
+          <div class="connect-buttons">
+            <a class="btn btn-primary" href="mailto:aanyamehta212@gmail.com">Email</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/aanyam" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-secondary" href="https://www.github.com/aanyamehta1" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-secondary" href="#" id="resume-btn">Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="about-header">
+          <h2 id="about-title" class="about-title">About</h2>
+        </header>
+        <div class="about-content">
+          <p class="about-paragraph">
+            I'm a Computer Science Honors student at UMass Amherst (Dec 2026), focused on AI, data systems, and full-stack engineering. I design backend APIs, intelligent agents, and ML tools that make software more human-centric.
+          </p>
+          <div class="status-chips">
+            <span class="chip">FastAPI + Kafka microservices</span>
+            <span class="chip">Exploring Agentic AI, RAG, MCP</span>
+            <span class="chip">Learning wireless fundamentals</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="projects-header">
+          <h2 id="projects-title">Projects</h2>
+        </header>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3 class="project-title">Security Master Microservices</h3>
+            <p class="project-outcome">FastAPI + Kafka + Snowflake microservices, Docker/K8s; used by 5+ trading teams.</p>
+            <div class="project-tech">
+              <span class="tech-chip">FastAPI</span><span class="tech-chip">Kafka</span><span class="tech-chip">Snowflake</span>
+              <span class="tech-chip">Docker</span><span class="tech-chip">K8s</span><span class="tech-chip">Python</span><span class="tech-chip">CI/CD</span>
+            </div>
+            <div class="project-buttons"><a class="btn btn-primary btn-small" href="https://github.com/aanyamehta1" target="_blank" rel="noopener">GitHub</a></div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">Forecasting Platform</h3>
+            <p class="project-outcome">Time-series demand models (MAPE/SMAPE) + Power BI dashboards.</p>
+            <div class="project-tech">
+              <span class="tech-chip">Python</span><span class="tech-chip">Pandas</span><span class="tech-chip">scikit-learn</span>
+              <span class="tech-chip">SQL</span><span class="tech-chip">Power BI</span>
+            </div>
+            <div class="project-buttons"><a class="btn btn-primary btn-small" href="#" target="_blank">GitHub</a></div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">Sync.ai</h3>
+            <p class="project-outcome">Multimodal agent (docs+audio) using RAG + Whisper + LangChain.</p>
+            <div class="project-tech">
+              <span class="tech-chip">Agentic AI</span><span class="tech-chip">LangChain</span><span class="tech-chip">Whisper</span>
+              <span class="tech-chip">Vector DB</span><span class="tech-chip">OpenAI</span><span class="tech-chip">Ollama</span>
+            </div>
+            <div class="project-buttons">
+              <a class="btn btn-primary btn-small" href="https://github.com/aanyamehta1/sync-ai" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-secondary btn-small" href="https://syncai-demo.vercel.app" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">Spotifynder</h3>
+            <p class="project-outcome">Social platform connecting users through shared music tastes. Features music profile swiping and advanced matching algorithm based on listening habits and preferences.</p>
+            <div class="project-tech">
+              <span class="tech-chip">Next.js</span><span class="tech-chip">Node.js</span>
+              <span class="tech-chip">Spotify API</span><span class="tech-chip">MongoDB</span>
+            </div>
+            <div class="project-buttons">
+              <a class="btn btn-primary btn-small" href="https://github.com/sheldor1510/spotifynder" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">UStudy</h3>
+            <p class="project-outcome">Study group finder application to connect students with similar courses and study preferences.</p>
+            <div class="project-tech">
+              <span class="tech-chip">React</span><span class="tech-chip">Firebase</span>
+              <span class="tech-chip">Node.js</span>
+            </div>
+            <div class="project-buttons">
+              <a class="btn btn-primary btn-small" href="https://github.com/aanyamehta1/ustudy" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">MinuteMatch</h3>
+            <p class="project-outcome">AI-powered mock interview platform with real-time feedback.</p>
+            <div class="project-tech">
+              <span class="tech-chip">Next.js</span><span class="tech-chip">Python</span><span class="tech-chip">FastAPI</span>
+              <span class="tech-chip">Embeddings</span><span class="tech-chip">PostgreSQL</span>
+            </div>
+            <div class="project-buttons">
+              <a class="btn btn-primary btn-small" href="#" target="_blank">GitHub</a>
+              <a class="btn btn-secondary btn-small" href="#" target="_blank">Live Demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="experience section" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="experience-header"><h2 id="experience-title">Experience</h2></header>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="company-logo">
+                <img src="images/jefferies.png" alt="Jefferies" class="company-logo-img">
+              </div>
+              <h3 class="timeline-title">Software/Data Platform Intern</h3>
+              <p class="timeline-company">Jefferies</p><p class="timeline-duration">Summer 2024</p>
+              <p class="timeline-description">FastAPI + Kafka microservices; Snowflake; Docker/K8s; producer/consumer patterns.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="company-logo">
+                <img src="images/ey.png" alt="Ernst & Young" class="company-logo-img">
+              </div>
+              <h3 class="timeline-title">Data Science Intern</h3>
+              <p class="timeline-company">Ernst & Young</p><p class="timeline-duration">Summer 2023</p>
+              <p class="timeline-description">Forecasting pipelines; Python + SQL; BI dashboards.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="company-logo">
+                <img src="images/hp.png" alt="Hewlett Packard Enterprise Tech Ventures" class="company-logo-img">
+              </div>
+              <h3 class="timeline-title">Venture Analyst</h3>
+              <p class="timeline-company">Hewlett Packard Enterprise Tech Ventures</p><p class="timeline-duration">Fall 2023</p>
+              <p class="timeline-description">AI startup research; SQL/Tableau analyses.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond Work -->
+    <section id="beyond" class="beyond section" aria-labelledby="beyond-title">
+      <div class="container">
+        <header class="beyond-header"><h2 id="beyond-title">Beyond Work</h2></header>
+        <div class="hobbies-grid">
+          <article class="hobby-card">
+            <div class="hobby-icon">
+              <img src="images/cics.jpg" alt="UMass CICS Teaching Assistant" class="org-logo">
+            </div>
+            <h3 class="hobby-title">Undergraduate Teaching Assistant</h3>
+            <p class="hobby-description">Mentoring students, leading discussion sections, grading assignments.</p>
+            <div class="hobby-tags">
+              <span class="tech-chip">Teaching</span><span class="tech-chip">Mentorship</span>
+            </div>
+          </article>
+          <article class="hobby-card">
+            <div class="hobby-icon">
+              <img src="images/hackumass.jpg" alt="HackUMass" class="org-logo">
+            </div>
+            <h3 class="hobby-title">Sponsorship Director</h3>
+            <p class="hobby-description">Secured $50K+ for HackUMass, managed sponsor relationships.</p>
+            <div class="hobby-tags">
+              <span class="tech-chip">Leadership</span><span class="tech-chip">Business Dev</span>
+            </div>
+          </article>
+          <article class="hobby-card">
+            <div class="hobby-icon">
+              <img src="images/180dc.jpg" alt="180 Degrees Consulting" class="org-logo">
+            </div>
+            <h3 class="hobby-title">Junior Analyst</h3>
+            <p class="hobby-description">180 Degrees Consulting, nonprofit strategy projects.</p>
+            <div class="hobby-tags">
+              <span class="tech-chip">Consulting</span><span class="tech-chip">Strategy</span>
+            </div>
+          </article>
+          <article class="hobby-card">
+            <div class="hobby-icon">
+              <img src="images/wics.jpg" alt="Women in Computer Science" class="org-logo">
+            </div>
+            <h3 class="hobby-title">Outreach Director</h3>
+            <p class="hobby-description">WiCS events, mentorship programs, speaker series.</p>
+            <div class="hobby-tags">
+              <span class="tech-chip">Community</span><span class="tech-chip">Events</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech -->
+    <section id="tech" class="tech section" aria-labelledby="tech-title">
+      <div class="container">
+        <header class="tech-header"><h2 id="tech-title">Tech</h2></header>
+
+        <div class="tech-rail" role="list">
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">Languages</h3>
+            <div class="tech-logos">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="SQL" class="tech-logo">
+            </div>
+          </div>
+
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">Backend</h3>
+            <div class="tech-logos">
+              <img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" alt="FastAPI" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" class="tech-logo">
+            </div>
+          </div>
+
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">Infrastructure</h3>
+            <div class="tech-logos">
+              <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Kafka" class="tech-logo">
+              <img src="https://www.vectorlogo.zone/logos/snowflake/snowflake-icon.svg" alt="Snowflake" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" class="tech-logo">
+            </div>
+          </div>
+
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">Cloud</h3>
+            <div class="tech-logos">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" class="tech-logo">
+              <img src="https://assets.vercel.com/image/upload/v1588805858/repositories/vercel/logo.png" alt="Vercel" class="tech-logo">
+            </div>
+          </div>
+
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">AI/ML</h3>
+            <div class="tech-logos">
+              <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" class="tech-logo">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" class="tech-logo">
+              <img src="https://www.langchain.com/langchain-grid.svg" alt="LangChain" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_openai.svg" alt="OpenAI" class="tech-logo">
+              <img src="https://huggingface.co/front/assets/huggingface_logo.svg" alt="Hugging Face" class="tech-logo">
+            </div>
+          </div>
+
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">Analytics</h3>
+            <div class="tech-logos">
+              <img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Power BI" class="tech-logo">
+              <img src="https://www.vectorlogo.zone/logos/tableau/tableau-icon.svg" alt="Tableau" class="tech-logo">
+            </div>
+          </div>
+
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">Web/App</h3>
+            <div class="tech-logos">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" class="tech-logo">
+              <img src="https://www.prisma.io/images/favicon-32x32.png" alt="Prisma" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/supabase-logo.svg" alt="Supabase" class="tech-logo">
+            </div>
+          </div>
+
+          <div class="tech-card" role="listitem">
+            <h3 class="tech-card-title">Tools</h3>
+            <div class="tech-logos">
+              <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" class="tech-logo">
+              <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" class="tech-logo">
+              <img src="https://raw.githubusercontent.com/swagger-api/swagger.io/wordpress/images/assets/SW-logo-clr.svg" alt="Swagger" class="tech-logo">
+              <img src="https://github.githubassets.com/images/modules/site/features/actions-icon-actions.svg" alt="GitHub Actions" class="tech-logo">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <footer id="contact" class="contact section" role="contentinfo">
+      <div class="container">
+        <header class="contact-header"><h2 id="contact-title">Contact</h2></header>
+        <div class="contact-buttons">
+          <a class="btn btn-primary" href="mailto:aanyamehta212@gmail.com">Email</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/aanyam" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-secondary" href="https://www.github.com/aanyamehta1" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-secondary" href="#" id="footer-resume-btn">Resume</a>
+        </div>
+        <p class="footer-text">© 2024 Aanya Mehta. Built with care.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="965px" height="345px" viewBox="0 0 965 345" version="1.1">
+  <title>HST_Logo</title>
+  <defs>
+    <linearGradient x1="5.68434189e-12%" y1="57.9351763%" x2="100%" y2="71.0910269%" id="linearGradient-1">
+      <stop stop-color="#67C8FA" offset="0%"></stop>
+      <stop stop-color="#001432" offset="100%"></stop>
+    </linearGradient>
+    <linearGradient x1="0%" y1="30.2854662%" x2="100%" y2="42.9111275%" id="linearGradient-2">
+      <stop stop-color="#67C8FA" offset="0%"></stop>
+      <stop stop-color="#001432" offset="100%"></stop>
+    </linearGradient>
+    <linearGradient x1="-29.2388431%" y1="35.6481212%" x2="129.162493%" y2="69.2905865%" id="linearGradient-3">
+      <stop stop-color="#67C8FA" offset="0%"></stop>
+      <stop stop-color="#001432" offset="100%"></stop>
+    </linearGradient>
+    <linearGradient x1="0%" y1="20.9059468%" x2="90.472313%" y2="74.5942787%" id="linearGradient-4">
+      <stop stop-color="#295C82" offset="0%"></stop>
+      <stop stop-color="#07203E" offset="100%"></stop>
+    </linearGradient>
+    <linearGradient x1="84.3517393%" y1="-47.3865456%" x2="425.032416%" y2="370.488804%" id="linearGradient-5">
+      <stop stop-color="#67C8FA" offset="0%"></stop>
+      <stop stop-color="#001432" offset="100%"></stop>
+    </linearGradient>
+    <linearGradient x1="170.864896%" y1="277.399038%" x2="-85.4986549%" y2="-157.02145%" id="linearGradient-6">
+      <stop stop-color="#001432" offset="0%"></stop>
+      <stop stop-color="#67C8FA" offset="100%"></stop>
+    </linearGradient>
+  </defs>
+  <g id="Logo-/-Booth" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="HST_Logo" transform="translate(9.493067, 8.659454)">
+      <g id="Group-2-Copy-4" transform="translate(0.000000, 0.000000)">
+        <path d="M334.289652,174.692074 C328.949857,112.755273 276.981683,64.1489874 213.660903,64.1489874 C163.983379,64.1489874 121.293372,94.0661104 102.624922,136.866319" id="Path-Copy-128" stroke="url(#linearGradient-1)" stroke-width="12.096" stroke-linecap="round" transform="translate(218.457287, 119.420530) rotate(43.000000) translate(-218.457287, -119.420530) "></path>
+        <path d="M4.18892946,160.611942 C13.2269937,218.548693 63.3449835,262.879969 123.817098,262.879969 C171.6103,262.879969 212.936018,235.189381 232.62598,194.976478" id="Path-Copy-129" stroke="url(#linearGradient-2)" stroke-width="12.096" stroke-linecap="round" transform="translate(118.407455, 211.745956) rotate(43.000000) translate(-118.407455, -211.745956) "></path>
+        <path d="M241.264932,147.421079 C233.870058,115.042823 204.89331,90.8840498 170.273979,90.8840498 C130.057752,90.8840498 97.4560589,123.485743 97.4560589,163.70197 C97.4560589,203.918197 130.057752,236.51989 170.273979,236.51989 C203.192577,236.51989 231.009376,214.676493 240.020706,184.69337" id="Path-Copy-130" stroke="url(#linearGradient-3)" stroke-width="12.096" stroke-linecap="round" transform="translate(169.360496, 163.701970) rotate(47.000000) translate(-169.360496, -163.701970) "></path>
+        <line x1="192.543189" y1="181.348957" x2="264.581189" y2="240.092184" id="Path-44-Copy-40" stroke="url(#linearGradient-4)" stroke-width="12.096" stroke-linecap="round"></line>
+        <line x1="70.4244505" y1="95.9904286" x2="108.456245" y2="125.704123" id="Path-44-Copy-41" stroke="url(#linearGradient-5)" stroke-width="12.096" stroke-linecap="round"></line>
+        <circle id="Oval-Copy-908" fill="#001431" cx="228.83614" cy="269.603149" r="19.0762704"></circle>
+        <circle id="Oval-Copy-909" fill="#67C8FA" cx="105.459953" cy="63.2465321" r="19.0762704"></circle>
+        <circle id="Oval-Copy-910" stroke="url(#linearGradient-6)" stroke-width="12.096" cx="171.940519" cy="161.240189" r="24.3746512"></circle>
+      </g>
+      <g id="Group-53" transform="translate(347.316732, 92.234126)" stroke="#25274D" stroke-linecap="round" stroke-width="15.84">
+        <path d="M242.19378,58.0400662 L363.279578,58.0400662 C383.056516,58.3003982 392.944984,67.2413005 392.944984,84.8627732 C392.944984,102.484246 385.107461,112.585445 369.432414,115.166371 L217.012562,115.166371 M390.267449,0.864 L246.677969,0.864 C226.901031,1.12433203 217.012562,10.0652344 217.012562,27.686707 C217.012562,45.3081797 224.850086,55.4093789 240.525133,57.9903047 L242.361667,57.9903047" id="Combined-Shape-Copy-36"></path>
+        <line x1="423.749348" y1="0.864" x2="599.324125" y2="0.864" id="Path-42-Copy-118"></line>
+        <line x1="0.864" y1="60.48" x2="164.548125" y2="60.48" id="Path-42-Copy-120"></line>
+        <line x1="511.672" y1="0.864" x2="511.672" y2="122.018063" id="Path-42-Copy-122"></line>
+        <line x1="170.208" y1="0.864" x2="170.208" y2="122.018063" id="Path-42-Copy-124"></line>
+        <line x1="0.864" y1="0.864" x2="0.864" y2="122.018063" id="Path-42-Copy-126"></line>
+      </g>
+    </g>
+  </g>
+</svg>

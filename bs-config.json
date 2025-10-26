@@ -1,0 +1,14 @@
+{
+  "files": ["*.html", "*.css", "*.js"],
+  "server": {
+    "baseDir": "./",
+    "index": "index.html"
+  },
+  "watch": true,
+  "watchOptions": {
+    "ignored": ["node_modules"]
+  },
+  "open": false,
+  "notify": false,
+  "reloadDelay": 100
+}
